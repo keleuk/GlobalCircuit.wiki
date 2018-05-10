@@ -1,5 +1,6 @@
 # Global
-* GND=Black 
+* GND=Black
+* &ast;V=Brown 
 * 5V=Red
 * 3V3=Purple
 # UART

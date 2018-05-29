@@ -6,3 +6,6 @@
 # UART
 * µcontroller RX=Orange (Red+Yellow)
 * µcontroller TX=Yellow
+# I2C
+* SDA=Blue
+* SCL=Green

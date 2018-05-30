@@ -1,6 +1,7 @@
 # Problem
 * ADC inputs are clamped between GND and VCC
 * We need to be able to sample negative voltages
+* Maximum ADC range: ±1.024v
 # Ideas
 
 Range can be doubled

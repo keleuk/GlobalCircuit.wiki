@@ -2,6 +2,13 @@
 * ADC inputs are clamped between GND and VCC
 * We need to be able to sample negative voltages
 # Ideas
+
+Range can be doubled
+* ADC VCC can be increased to 5v
+* Offsets would be increased to 2.048
+* Range would be increased to ±2.048
+* Level-shifting needed
+
 Differential mode sampling, ADC-=ProbeGND=GND+1.024, ADC+=Probe
 * Less complexity in probes
 * High input impedance

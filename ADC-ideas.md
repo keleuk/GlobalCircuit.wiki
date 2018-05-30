@@ -5,7 +5,7 @@
 
 # Questions
 * Is ±2.048 range worth the complexity of level-shifting?
-* Tradeoff: multiple grounds vs level-shifting in probes
+* Tradeoff: multiple grounds vs DC offset in probes
 * ^If level-shifting, can we lower the input impedance to double the precision?
 
 # Ideas

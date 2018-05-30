@@ -2,6 +2,12 @@
 * ADC inputs are clamped between GND and VCC
 * We need to be able to sample negative voltages
 * Maximum ADC range: ±1.024v
+
+# Questions
+* Is ±2.048 range worth the complexity of level-shifting?
+* Tradeoff: multiple grounds vs level-shifting in probes
+* ^If level-shifting, can we lower the input impedance to double the precision?
+
 # Ideas
 
 Range can be doubled

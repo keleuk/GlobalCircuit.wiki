@@ -6,4 +6,4 @@ Case conventions:
 
 Initialize a module:
 
-```ModuleInit()```
+```InitModule()```

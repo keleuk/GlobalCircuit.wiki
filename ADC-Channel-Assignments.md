@@ -1,7 +1,9 @@
-* A0C0 (0)=V+
-* A0C1 (1)=VD
-* A0C2 (2)=H+
+* ADC0 AIN0 (0)=V+
+* ADC0 AIN1 (1)=VD
+* ADC0 AIN2 (2)=H+
+* ADC0 AIN3 = GND
 
-* A1C0 (3)=HD
-* A1C1 (4)=V-
-* A1C2 (5)=H-
+* ADC1 AIN0 (3)=HD
+* ADC1 AIN1 (4)=V-
+* ADC1 AIN2 (5)=H-
+* ADC1 AIN3 = GND

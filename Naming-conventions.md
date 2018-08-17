@@ -7,3 +7,6 @@ Case conventions:
 Initialize a module:
 
 ```InitModule()```
+
+Define statements:
+```MODULE_DEFINE```

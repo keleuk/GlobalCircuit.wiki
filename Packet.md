@@ -1,0 +1,20 @@
+name | type | start | size
+-----|------|-------|-----
+version | uint8_t | 0 | 1
+yikes | uint8_t | 1 | 1
+seq | uint16_t | 2 | 2
+time | uint32_t | 4 | 4
+lat | uint32_t | 8 | 4
+lon | uint32_t | 12 | 4
+alt | uint32_t | 16 | 4
+horiz1 | uint16_t[12] | 20 | 24
+horiz2 | uint16_t[12] | 44 | 24
+horizD | uint16_t[12] | 68 | 24
+vert1 | uint16_t | 92 | 2
+vert2 | uint16_t | 94 | 2
+vertD | uint16_t | 96 | 2
+compassX | uint16_t[12] | 98 | 24
+compassY | uint16_t[12] | 122 | 24
+cVertH | uint16_t[15] | 146 | 30
+cVertL | uint16_t[15] | 176 | 30
+sup | sup_t | 206 | 4

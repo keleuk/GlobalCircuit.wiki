@@ -3,10 +3,10 @@ name | type | start | size | description
 version | uint8_t | 0 | 1 | Protocol version- Increments with each change to packet structure
 yikes | uint8_t | 1 | 1 | Error code bits- see [table below](#yikes-bits)
 seq | uint16_t | 2 | 2 | Sequence ID- 0 on boot, increments each packet
-time | uint32_t | 4 | 4 | TODO
-lat | uint32_t | 8 | 4 | TODO
-lon | uint32_t | 12 | 4 | TODO
-alt | uint32_t | 16 | 4 | TODO
+time | uint32_t | 4 | 4 | GPS time, see [note](#gps-time)
+lat | uint32_t | 8 | 4 | GPS latitude, see [note](#gps-location)
+lon | uint32_t | 12 | 4 | GPS longitude, see [note](#gps-location)
+alt | uint32_t | 16 | 4 | GPS altitude, in meters*10
 horiz1 | uint16_t[12] | 20 | 24 | Horizontal probe 1 electric field- raw adc value, 1 per 5 seconds
 horiz2 | uint16_t[12] | 44 | 24 | Horizontal probe 2 electric field- raw adc value, 1 per 5 seconds
 horizD | uint16_t[12] | 68 | 24 | Horizontal delta electric field- raw adc value, 1 per 5 seconds
@@ -15,9 +15,20 @@ vert2 | uint16_t | 94 | 2 | Vertical probe 2 electric field- raw adc value
 vertD | uint16_t | 96 | 2 | Vertical delta electric field- raw adc value
 compassX | uint16_t[12] | 98 | 24 | Magnetic field x component- raw compass value, 1 per 5 seconds
 compassY | uint16_t[12] | 122 | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
-cVert1 | uint16_t[15] | 146 | 30 | Vertical probe 1 conductivity data- raw adc value, see [note](conductivity)
-cVert1 | uint16_t[15] | 176 | 30 | Vertical probe 2 conductivity data- raw adc value, see [note](conductivity)
+cVert1 | uint16_t[15] | 146 | 30 | Vertical probe 1 conductivity data- raw adc value, see [note](#conductivity)
+cVert1 | uint16_t[15] | 176 | 30 | Vertical probe 2 conductivity data- raw adc value, see [note](#conductivity)
 sup | sup_t | 206 | 4 | TODO
+
+# GPS time:
+To decode GPS time, convert to decimal- the resulting value is the time in hhmmss
+`0x00034A01 -> 215553 -> 21:55:53 UTC`
+
+#GPS location:
+Latitude and longitude are encoded with a sign bit.
+Bit 31 is set if the coordinate is negative, and bits 0:30 store the magnitude of the coordinate.
+Convert the magnitude to decimal- the resulting value is the coordinate in dddmm.mmmm
+`0x02D378F0 -> +0x02D378F0 -> + 47413488 -> + 47°41.3488'`
+`0x8746F188 -> -0x0746F188 -> -122089864 -> -122° 8.9864'`
 
 # Conductivity:
 Conductivity data is is collected over a 15-second interval at a rate of 10 points per second.

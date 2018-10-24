@@ -23,7 +23,7 @@ sup | sup_t | 206 | 4 | TODO
 To decode GPS time, convert to decimal- the resulting value is the time in hhmmss
 `0x00034A01 -> 215553 -> 21:55:53 UTC`
 
-#GPS location:
+# GPS location:
 Latitude and longitude are encoded with a sign bit.
 Bit 31 is set if the coordinate is negative, and bits 0:30 store the magnitude of the coordinate.
 Convert the magnitude to decimal- the resulting value is the coordinate in dddmm.mmmm

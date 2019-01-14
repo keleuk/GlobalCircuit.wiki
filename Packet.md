@@ -16,7 +16,7 @@ vertD | uint16_t | 96 | 2 | Vertical delta electric field- raw adc value
 compassX | uint16_t[12] | 98 | 24 | Magnetic field x component- raw compass value, 1 per 5 seconds
 compassY | uint16_t[12] | 122 | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
 cVert1 | uint16_t[15] | 146 | 30 | Vertical probe 1 conductivity data- raw adc value, see [note](#conductivity)
-cVert1 | uint16_t[15] | 176 | 30 | Vertical probe 2 conductivity data- raw adc value, see [note](#conductivity)
+cVert2 | uint16_t[15] | 176 | 30 | Vertical probe 2 conductivity data- raw adc value, see [note](#conductivity)
 sup | sup_t | 206 | 4 | TODO
 
 # GPS time:

@@ -1,4 +1,4 @@
-# **_Packet version: 2_**
+# **_Packet version: ②_**
 
 name | type | start | size | description
 -----|------|-------|------|---------------

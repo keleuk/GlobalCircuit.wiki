@@ -1,3 +1,5 @@
+# **_Packet version: 2_**
+
 name | type | start | size | description
 -----|------|-------|------|---------------
 version | uint8_t | 0 | 1 | Protocol version- Increments with each change to packet structure

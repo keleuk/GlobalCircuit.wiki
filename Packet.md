@@ -1,4 +1,6 @@
-# **_Packet version: _②**
+# **Packet version:②**
+
+# **Endianness: Little**
 
 name | type | start | size | description
 -----|------|-------|------|---------------

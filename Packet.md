@@ -52,3 +52,20 @@ looprate |1         |0x02  | True if the main loop takes more than 100ms to comp
 gpstick  |2         |0x04  | True if GPS pulse-per-second input early/late/missing
 rberror  |3         |0x08  | True if RockBlock returns ERROR
 rbtime   |4         |0x10  | True if RockBlock soft or firm timeout
+
+# Conductivity example:
+~~~
+   -01:00:	Flight begin
+    00:00:	Send packet id=0 (first packet)
+    ...
+    09:00:	Conductivity begin
+    09:15:	Conductivity end
+    10:00:	Transmit conductivity 09:00.0-09:01.5
+    11:00:	Transmit conductivity 09:01.5-09:03.0
+    ...
+    19:00:	Transmit conductivity 09:13.5-09:15.0
+    19:00:	Conductivity begin
+    19:15:	Conductivity end
+    20:00:	Transmit conductivity 19:00.0-19:01.5
+    21:00:	Transmit conductivity 19:01.5-19:03.0
+~~~

@@ -21,7 +21,7 @@ compassX | uint16_t[12] | 98 | 24 | Magnetic field x component- raw compass valu
 compassY | uint16_t[12] | 122 | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
 cVert1 | uint16_t[15] | 146 | 30 | Vertical probe 1 conductivity data- raw adc value, see [note](#conductivity)
 cVert2 | uint16_t[15] | 176 | 30 | Vertical probe 2 conductivity data- raw adc value, see [note](#conductivity)
-sup | sup_t | 206 | 4 | TODO
+sup | sup_t | 206 | 4 | Supervision Field- see [table below](#sup-field)
 
 # GPS time:
 To decode GPS time, convert to decimal- the resulting value is the time in hhmmss
@@ -52,6 +52,19 @@ looprate |1         |0x02  | True if the main loop takes more than 100ms to comp
 gpstick  |2         |0x04  | True if GPS pulse-per-second input early/late/missing
 rberror  |3         |0x08  | True if RockBlock returns ERROR
 rbtime   |4         |0x10  | True if RockBlock soft or firm timeout
+
+# Sup field:
+<table>
+<tr><th></th><th colspan=4>Byte offset</th></tr>
+<tr><th>Packet ID (mod 10)</th><th>0</th><th>1</th><th>2</th><th>3</th></tr>
+<tr><td>0</td><td colspan=4>Temperature</td></tr>
+<tr><td>1</td><td colspan=4>Pressure</td></tr>
+<tr><td>2</td><td colspan=2>IL0</td><td colspan=2>IL1</td></tr>
+<tr><td>3</td><td colspan=2>IL2</td><td colspan=2>IH0</td></tr>
+<tr><td>4</td><td colspan=2>IH1</td><td colspan=2>IH2</td></tr>
+<tr><td>5</td><td colspan=2>T0</td><td colspan=2>T1</td></tr> 
+<tr><td>6</td><td colspan=2>T2</td><td colspan=2>N/A</td></tr>
+</table>
 
 # Conductivity example:
 ~~~

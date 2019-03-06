@@ -1,7 +1,6 @@
-# **Packet version:③.beta1**
-
 # **Endianness: Little**
 
+# **Packet version:③**
 name | type | start | size | description
 -----|------|-------|------|---------------
 version | uint8_t | 0 | 1 | Protocol version- Increments with each change to packet structure
@@ -14,15 +13,15 @@ alt | uint32_t | 16 | 4 | GPS altitude, in meters*10
 horiz1 | uint16_t[12] | 20 | 24 | Horizontal probe 1 electric field- raw adc value, 1 per 5 seconds
 horiz2 | uint16_t[12] | 44 | 24 | Horizontal probe 2 electric field- raw adc value, 1 per 5 seconds
 horizD | uint16_t[12] | 68 | 24 | Horizontal delta electric field- raw adc value, 1 per 5 seconds
-vert1 | uint16_t[12] | -- | 24 | Vertical probe 1 electric field- raw adc value
-vert2 | uint16_t[12] | -- | 24 | Vertical probe 2 electric field- raw adc value
-vertD | uint16_t[12] | -- | 24 | Vertical delta electric field- raw adc value
-compassX | uint16_t[12] | -- | 24 | Magnetic field x component- raw compass value, 1 per 5 seconds
-compassY | uint16_t[12] | -- | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
-compassZ | uint16_t[12] | -- | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
-cVert1 | uint16_t[15] | -- | 30 | Vertical probe 1 conductivity data- raw adc value, see [note](#conductivity)
-cVert2 | uint16_t[15] | -- | 30 | Vertical probe 2 conductivity data- raw adc value, see [note](#conductivity)
-sup | sup_t | -- | 4 | Supervision Field- see [table below](#sup-field)
+vert1 | uint16_t[12] | 92 | 24 | Vertical probe 1 electric field- raw adc value
+vert2 | uint16_t[12] | 116 | 24 | Vertical probe 2 electric field- raw adc value
+vertD | uint16_t[12] | 140 | 24 | Vertical delta electric field- raw adc value
+compassX | uint16_t[12] | 164 | 24 | Magnetic field x component- raw compass value, 1 per 5 seconds
+compassY | uint16_t[12] | 188 | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
+compassZ | uint16_t[12] | 212 | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
+cVert1 | uint16_t[15] | 236 | 30 | Vertical probe 1 conductivity data- raw adc value, see [note](#conductivity)
+cVert2 | uint16_t[15] | 266 | 30 | Vertical probe 2 conductivity data- raw adc value, see [note](#conductivity)
+sup | sup_t | 296 | 4 | Supervision Field- see [table below](#sup-field)
 
 
 # GPS time:

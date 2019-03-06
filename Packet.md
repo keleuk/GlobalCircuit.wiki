@@ -1,4 +1,4 @@
-# **Packet version:②**
+# **Packet version:③.beta1**
 
 # **Endianness: Little**
 
@@ -14,14 +14,16 @@ alt | uint32_t | 16 | 4 | GPS altitude, in meters*10
 horiz1 | uint16_t[12] | 20 | 24 | Horizontal probe 1 electric field- raw adc value, 1 per 5 seconds
 horiz2 | uint16_t[12] | 44 | 24 | Horizontal probe 2 electric field- raw adc value, 1 per 5 seconds
 horizD | uint16_t[12] | 68 | 24 | Horizontal delta electric field- raw adc value, 1 per 5 seconds
-vert1 | uint16_t | 92 | 2 | Vertical probe 1 electric field- raw adc value
-vert2 | uint16_t | 94 | 2 | Vertical probe 2 electric field- raw adc value
-vertD | uint16_t | 96 | 2 | Vertical delta electric field- raw adc value
-compassX | uint16_t[12] | 98 | 24 | Magnetic field x component- raw compass value, 1 per 5 seconds
-compassY | uint16_t[12] | 122 | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
-cVert1 | uint16_t[15] | 146 | 30 | Vertical probe 1 conductivity data- raw adc value, see [note](#conductivity)
-cVert2 | uint16_t[15] | 176 | 30 | Vertical probe 2 conductivity data- raw adc value, see [note](#conductivity)
-sup | sup_t | 206 | 4 | Supervision Field- see [table below](#sup-field)
+vert1 | uint16_t[12] | -- | 24 | Vertical probe 1 electric field- raw adc value
+vert2 | uint16_t[12] | -- | 24 | Vertical probe 2 electric field- raw adc value
+vertD | uint16_t[12] | -- | 24 | Vertical delta electric field- raw adc value
+compassX | uint16_t[12] | -- | 24 | Magnetic field x component- raw compass value, 1 per 5 seconds
+compassY | uint16_t[12] | -- | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
+compassZ | uint16_t[12] | -- | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
+cVert1 | uint16_t[15] | -- | 30 | Vertical probe 1 conductivity data- raw adc value, see [note](#conductivity)
+cVert2 | uint16_t[15] | -- | 30 | Vertical probe 2 conductivity data- raw adc value, see [note](#conductivity)
+sup | sup_t | -- | 4 | Supervision Field- see [table below](#sup-field)
+
 
 # GPS time:
 To decode GPS time, convert to decimal- the resulting value is the time in hhmmss
@@ -63,7 +65,8 @@ rbtime   |4         |0x10  | True if RockBlock soft or firm timeout
 <tr><td>3</td><td colspan=2>IL2</td><td colspan=2>IH0</td></tr>
 <tr><td>4</td><td colspan=2>IH1</td><td colspan=2>IH2</td></tr>
 <tr><td>5</td><td colspan=2>T0</td><td colspan=2>T1</td></tr> 
-<tr><td>6</td><td colspan=2>T2</td><td colspan=2>N/A</td></tr>
+<tr><td>6</td><td colspan=2>T2</td><td colspan=2>Tmag</td></tr>
+<tr><td>7</td><td colspan=2>Tadc1</td><td colspan=2>Tadc2</td></tr>
 </table>
 
 # Conductivity example:

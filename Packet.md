@@ -84,3 +84,6 @@ rbtime   |4         |0x10  | True if RockBlock soft or firm timeout
     20:00:	Transmit conductivity 19:00.0-19:01.5
     21:00:	Transmit conductivity 19:01.5-19:03.0
 ~~~
+
+
+During the conductivity 15s, regular probe fields set to 0xDDDD

@@ -86,4 +86,4 @@ rbtime   |4         |0x10  | True if RockBlock soft or firm timeout
 ~~~
 
 
-During the conductivity 15s, regular probe fields set to 0xDDDD
+During the conductivity 15s, regular probe fields set to 0xDEAD

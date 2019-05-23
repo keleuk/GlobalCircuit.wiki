@@ -55,6 +55,7 @@ looprate |1         |0x02  | True if the main loop takes more than 100ms to comp
 gpstick  |2         |0x04  | True if GPS pulse-per-second input early/late/missing
 rberror  |3         |0x08  | True if RockBlock returns ERROR
 rbtime   |4         |0x10  | True if RockBlock soft or firm timeout
+gpslock  |5         |0x20  | True if GPS failed to lock within current packet
 
 # Sup field:
 <table>

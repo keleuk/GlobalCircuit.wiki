@@ -89,7 +89,7 @@ In Progress |0x02   | Waiting for response from XBee
 PIC16 Fail |0x03    | PIC16 failed to respond when cutdown was requested 
 Timeout  |0x04      | No response received from XBee after 125 seconds
 Cutdown Fail |0x05  | Message received from XBee was not correct
-Acknowledge |0xAC   | Acknowledging a request to initial
+Acknowledge |0xAC   | Acknowledging a request to initiate cutdown
 
 # Conductivity example:
 ~~~

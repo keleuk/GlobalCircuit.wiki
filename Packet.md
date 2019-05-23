@@ -109,4 +109,4 @@ Acknowledge |0xAC   | Acknowledging a request to initial
 ~~~
 
 
-During the conductivity 15s, regular probe fields set to 0xDEAD
+By default, packet values are 0xDEAD, these values are to be ignored.

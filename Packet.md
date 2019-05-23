@@ -1,6 +1,6 @@
 # **Endianness: Little**
 
-# **Packet version:③**
+# **Packet version:④**
 name | type | start | size | description
 -----|------|-------|------|---------------
 version | uint8_t | 0 | 1 | Protocol version- Increments with each change to packet structure
@@ -22,7 +22,8 @@ compassZ | uint16_t[12] | 212 | 24 | Magnetic field y component- raw compass val
 cVert1 | uint16_t[15] | 236 | 30 | Vertical probe 1 conductivity data- raw adc value, see [note](#conductivity)
 cVert2 | uint16_t[15] | 266 | 30 | Vertical probe 2 conductivity data- raw adc value, see [note](#conductivity)
 sup | sup_t | 296 | 4 | Supervision Field- see [table below](#sup-field)
-
+ballast | 300 | 1 | Ballast status flags- see [table below](#ballast-status)
+cutdown | 301 | 1 | Cutdown status flags- see [table below](#
 
 # GPS time:
 To decode GPS time, convert to decimal- the resulting value is the time in hhmmss

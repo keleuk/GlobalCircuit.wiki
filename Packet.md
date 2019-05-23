@@ -45,7 +45,7 @@ Convert the magnitude to decimal- the resulting value is the coordinate in dddmm
 Conductivity data is is collected over a 15-second interval at a rate of 10 points per second.
 
 Each packet contains 1.5 seconds of data, the data is interweaved between packets so that the curve of data can be seen if a packet is dropped. The time that a specific value was taken at 
-t = (index * 10) + (sequence % 10)
+t = ((index * 10) + (sequence % 10)) * 100ms
 
 # Yikes bits:
 name     | position | mask | description

@@ -22,8 +22,8 @@ compassZ | uint16_t[12] | 212 | 24 | Magnetic field y component- raw compass val
 cVert1 | uint16_t[15] | 236 | 30 | Vertical probe 1 conductivity data- raw adc value, see [note](#conductivity)
 cVert2 | uint16_t[15] | 266 | 30 | Vertical probe 2 conductivity data- raw adc value, see [note](#conductivity)
 sup | sup_t | 296 | 4 | Supervision Field- see [table below](#sup-field)
-ballast | 300 | 1 | Ballast status flags- see [table below](#ballast-status)
-cutdown | 301 | 1 | Cutdown status flags- see [table below](#
+ballast | uint8_t | 300 | 1 | Ballast status flags- see [table below](#ballast-status)
+cutdown | uint8_t | 301 | 1 | Cutdown status flags- see [table below](#cutdown-status)
 
 # GPS time:
 To decode GPS time, convert to decimal- the resulting value is the time in hhmmss
@@ -44,7 +44,8 @@ Convert the magnitude to decimal- the resulting value is the coordinate in dddmm
 # Conductivity:
 Conductivity data is is collected over a 15-second interval at a rate of 10 points per second.
 
-Each packet contains 1.5 seconds of data, with the first data point having been taken at t=1.5*(seq%10)
+Each packet contains 1.5 seconds of data, the data is interweaved between packets so that the curve of data can be seen if a packet is dropped. The time that a specific value was taken at 
+t = (index * 10) + (sequence % 10)
 
 # Yikes bits:
 name     | position | mask | description
@@ -68,6 +69,27 @@ rbtime   |4         |0x10  | True if RockBlock soft or firm timeout
 <tr><td>6</td><td colspan=2>T2</td><td colspan=2>Tmag</td></tr>
 <tr><td>7</td><td colspan=2>Tadc1</td><td colspan=2>Tadc2</td></tr>
 </table>
+
+# Ballast Status:
+name     | value    | description
+---------|----------|-------------
+Idle     |0x00      | Not currently active 
+Success  |0x01      | Completed successfully
+Address Fail |0x02  | Failed to address
+Arm Fail |0x03      | Failed to arm 
+Fire Fail|0x04      | Failed to fire
+Acknowledge |0xAC   | Acknowledging a request to drop ballast
+
+# Cutdown Status:
+name     | value    | description
+---------|----------|-------------
+Idle     |0x00      | Not currently active 
+Success  |0x01      | Completed successfully
+In Progress |0x02   | Waiting for response from XBee
+PIC16 Fail |0x03    | PIC16 failed to respond when cutdown was requested 
+Timeout  |0x04      | No response received from XBee after 125 seconds
+Cutdown Fail |0x05  | Message received from XBee was not correct
+Acknowledge |0xAC   | Acknowledging a request to initial
 
 # Conductivity example:
 ~~~

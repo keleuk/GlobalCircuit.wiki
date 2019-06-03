@@ -15,3 +15,4 @@
 * µcontroller GPIO Input=Orange
 * µcontroller GPIO Output=Yellow
 * No Connect (NC)=Gray
+* [VGA Label Document](https://docs.google.com/document/d/1Q6fGfBLWRJM8yhdgbDO8CkS7lr4j_PzyzKbanEi54xU/edit)

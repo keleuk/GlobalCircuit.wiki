@@ -11,3 +11,7 @@
 # I2C
 * SDA=Green
 * SCL=Blue
+# VGA Connector
+* µcontroller GPIO Input=Orange
+* µcontroller GPIO Output=Yellow
+* No Connect (NC)=Gray

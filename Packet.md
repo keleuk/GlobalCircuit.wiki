@@ -60,15 +60,15 @@ gpslock  |5         |0x20  | True if GPS failed to lock within current packet
 # Sup field:
 <table>
 <tr><th></th><th colspan=4>Byte offset</th></tr>
-<tr><th>Packet ID (mod 10)</th><th>0</th><th>1</th><th>2</th><th>3</th></tr>
+<tr><th>Packet ID (mod 10)</th><th>3</th><th>2</th><th>1</th><th>0</th></tr>
 <tr><td>0</td><td colspan=4>Temperature</td></tr>
 <tr><td>1</td><td colspan=4>Pressure</td></tr>
-<tr><td>2</td><td colspan=2>IL0</td><td colspan=2>IL1</td></tr>
-<tr><td>3</td><td colspan=2>IL2</td><td colspan=2>IH0</td></tr>
-<tr><td>4</td><td colspan=2>IH1</td><td colspan=2>IH2</td></tr>
-<tr><td>5</td><td colspan=2>T0</td><td colspan=2>T1</td></tr> 
-<tr><td>6</td><td colspan=2>T2</td><td colspan=2>Tmag</td></tr>
-<tr><td>7</td><td colspan=2>Tadc1</td><td colspan=2>Tadc2</td></tr>
+<tr><td>2</td><td colspan=2>IL1</td><td colspan=2>IL0</td></tr>
+<tr><td>3</td><td colspan=2>IH0</td><td colspan=2>IL2</td></tr>
+<tr><td>4</td><td colspan=2>IH2</td><td colspan=2>IH1</td></tr>
+<tr><td>5</td><td colspan=2>T1</td><td colspan=2>T0</td></tr> 
+<tr><td>6</td><td colspan=2>Tmag</td><td colspan=2>T2</td></tr>
+<tr><td>7</td><td colspan=2>Tadc2</td><td colspan=2>Tadc1</td></tr>
 </table>
 
 # Ballast Status:

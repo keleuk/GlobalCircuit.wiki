@@ -69,6 +69,8 @@ gpslock  |5         |0x20  | True if GPS failed to lock within current packet
 <tr><td>5</td><td colspan=2>T1</td><td colspan=2>T0</td></tr> 
 <tr><td>6</td><td colspan=2>Tmag</td><td colspan=2>T2</td></tr>
 <tr><td>7</td><td colspan=2>Tadc2</td><td colspan=2>Tadc1</td></tr>
+<tr><td>8</td><td colspan=2>Text</td><td colspan=2>TRB</td></tr>
+
 </table>
 
 # Ballast Status:

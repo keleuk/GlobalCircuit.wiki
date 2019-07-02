@@ -1,6 +1,6 @@
 # **Endianness: Little**
 
-# **Packet version:④**
+# **Packet version:⑤**
 name | type | start | size | description
 -----|------|-------|------|---------------
 version | uint8_t | 0 | 1 | Protocol version- Increments with each change to packet structure
@@ -24,6 +24,7 @@ cVert2 | uint16_t[15] | 266 | 30 | Vertical probe 2 conductivity data- raw adc v
 sup | sup_t | 296 | 4 | Supervision Field- see [table below](#sup-field)
 ballast | uint8_t | 300 | 1 | Ballast status flags- see [table below](#ballast-status)
 cutdown | uint8_t | 301 | 1 | Cutdown status flags- see [table below](#cutdown-status)
+Ctime   | uint32_t | 302 | 4 | GPS time when last conductivity measurement was taken
 
 # GPS time:
 To decode GPS time, convert to decimal- the resulting value is the time in hhmmss
@@ -56,6 +57,7 @@ gpstick  |2         |0x04  | True if GPS pulse-per-second input early/late/missi
 rberror  |3         |0x08  | True if RockBlock returns ERROR
 rbtime   |4         |0x10  | True if RockBlock soft or firm timeout
 gpslock  |5         |0x20  | True if GPS failed to lock within current packet
+condpol  |6         |0x40  | Indicates polarity of conductivity probes, 0: Upper probe charged, 1: Lower probe charged
 
 # Sup field:
 <table>

@@ -71,7 +71,7 @@ condpol  |6         |0x40  | Indicates polarity of conductivity probes, 0: Upper
 <tr><td>5</td><td colspan=2>T1</td><td colspan=2>T0</td></tr> 
 <tr><td>6</td><td colspan=2>Tmag</td><td colspan=2>T2</td></tr>
 <tr><td>7</td><td colspan=2>Tadc2</td><td colspan=2>Tadc1</td></tr>
-<tr><td>8</td><td colspan=2>Text</td><td colspan=2>TRB</td></tr>
+<tr><td>8</td><td colspan=2>TRB</td><td colspan=2>Text</td></tr>
 
 </table>
 

@@ -76,25 +76,25 @@ condpol  |6         |0x40  | Indicates polarity of conductivity probes, 0: Upper
 </table>
 
 # Ballast Status:
-name     | value    | description
----------|----------|-------------
-Idle     |0x00      | Not currently active 
-Success  |0x01      | Completed successfully
-Address Fail |0x02  | Failed to address
-Arm Fail |0x03      | Failed to arm 
-Fire Fail|0x04      | Failed to fire
-Acknowledge |0xAC   | Acknowledging a request to drop ballast
+name     | value (HEX)  | value (DEC)  | description
+---------|--------------|--------------|------------
+Idle     |0x00          | 0            | Not currently active 
+Success  |0x01          | 1            | Completed successfully
+Address Fail |0x02      | 2            | Failed to address
+Arm Fail |0x03          | 3            | Failed to arm 
+Fire Fail|0x04          | 4            | Failed to fire
+Acknowledge |0xAC       | 172          | Acknowledging a request to drop ballast
 
 # Cutdown Status:
-name     | value    | description
----------|----------|-------------
-Idle     |0x00      | Not currently active 
-Success  |0x01      | Completed successfully
-In Progress |0x02   | Waiting for response from XBee
-PIC16 Fail |0x03    | PIC16 failed to respond when cutdown was requested 
-Timeout  |0x04      | No response received from XBee after 125 seconds
-Cutdown Fail |0x05  | Message received from XBee was not correct
-Acknowledge |0xAC   | Acknowledging a request to initiate cutdown
+name     | value (HEX)   | value (DEC)  | description
+---------|---------------|--------------|------------
+Idle     |0x00           | 0            | Not currently active 
+Success  |0x01           | 1            | Completed successfully
+In Progress |0x02        | 2            | Waiting for response from XBee
+PIC16 Fail |0x03         | 3            | PIC16 failed to respond when cutdown was requested 
+Timeout  |0x04           | 4            | No response received from XBee after 125 seconds
+Cutdown Fail |0x05       | 5            | Message received from XBee was not correct
+Acknowledge |0xAC        | 172          | Acknowledging a request to initiate cutdown
 
 # Conductivity example:
 ~~~

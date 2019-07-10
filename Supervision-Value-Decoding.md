@@ -7,14 +7,16 @@ ID=0 -> least significant 16 bits.
 # Sequence 0 
 ### Altimeter Temperature
 Temperature recorded by the altimeter module inside of the payload. (unsigned 32 bits)
-
-Value/100 = °K
+ValueH -> ID=1
+ValueL -> ID=0
+(ValueH*65536 + ValueL)/100 = °K
 
 # Sequence 1 
 ### Altimeter Pressure
 Pressure recorded by the altimeter module inside of the payload. (unsigned 32 bits)
-
-Value/100 = mBars
+ValueH -> ID=1
+ValueL -> ID=0
+(ValueH*65536 + ValueL)/100 = mBars
 
 # Sequence 2
 ### Vbat-

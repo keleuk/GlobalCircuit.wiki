@@ -48,12 +48,12 @@ Value * 3.3 / 1023 * 500 = mA
 
 # Sequence 5
 ### T2
-Internal payload temperature. (unsigned 16 bits, ID=1)
+Internal payload temperature on the circuit. (unsigned 16 bits, ID=1)
 
 Value * 3.3 / 1023 * 111 = °K
 
 ### T1
-Internal payload temperature. (unsigned 16 bits, ID=0)
+Internal payload temperature on batteries. (unsigned 16 bits, ID=0)
 
 Value * 3.3 / 1023 * 111 = °K
 

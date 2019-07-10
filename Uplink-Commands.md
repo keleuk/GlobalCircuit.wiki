@@ -38,9 +38,9 @@ HEX  : 42414C4C52455155
 Request a ballast drop. When the payload receives this message, the BALL field in the next packet will be set to 0xAC.
 
 ### Ballast-Confirm
-UTF-8: BALLCONF? (?= 0-F)
+UTF-8: BALLCONF? (?= 0-7)
 
-HEX  : 42414C4C434F4E460? (?= 0-F)
+HEX  : 42414C4C434F4E463? (?= 0-7)
 
 Confirm a ballast drop on the specified address(N). Send this command when the packet shows BALL=0xAC.
 

@@ -52,10 +52,12 @@ Value + ~10 = °C
 
 ### Tadc1
 Temperature read by ADC1. (signed 16 bits)
+
 Value * 0.03125 = °C
 
 ### Tadc2
 Temperature read by ADC2 (signed 16 bits)
+
 Value * 0.03125 = °C
 
 ### Trock

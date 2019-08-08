@@ -38,8 +38,8 @@ Vbat- | uint16_t | 317 | 2 | Negative battery voltage, see [Supervision Decoding
 Tbat | uint16_t | 325 | 2 | Temperature of batteries, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
 Tcomp | uint16_t | 327 | 2 | Temperature of computing board, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
 Tmag | uint16_t | 329 | 2 | Temperature read by magnetometer, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
-Tadc1 | uint16_t | 331 | 2 | Temperature read by ADC1, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
-Tadc2 | uint16_t | 333 | 2 | Temperature read by ADC2, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
+Tadc1 | int16_t | 331 | 2 | Temperature read by ADC1, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
+Tadc2 | int16_t | 333 | 2 | Temperature read by ADC2, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
 Text | uint16_t | 335 | 2 | Temperature outside of the payload, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
 Trock | uint16_t | 337 | 2 | Temperature of the RockBLOCK, [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
 

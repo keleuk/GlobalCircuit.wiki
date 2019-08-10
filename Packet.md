@@ -10,17 +10,17 @@ time | uint32_t | 4 | 4 | GPS time, Unix epoch time (seconds since 01/01/1970, 0
 lat | uint32_t | 8 | 4 | GPS latitude, see [note](#gps-location)
 lon | uint32_t | 12 | 4 | GPS longitude, see [note](#gps-location)
 alt | uint32_t | 16 | 4 | GPS altitude, in meters*10
-horiz1 | uint16_t[12] | 20 | 24 | Horizontal probe 1 electric field- raw adc value, 1 per 5 seconds
-horiz2 | uint16_t[12] | 44 | 24 | Horizontal probe 2 electric field- raw adc value, 1 per 5 seconds
-horizD | uint16_t[12] | 68 | 24 | Horizontal delta electric field- raw adc value, 1 per 5 seconds
-vert1 | uint16_t[12] | 92 | 24 | Vertical probe 1 electric field- raw adc value
-vert2 | uint16_t[12] | 116 | 24 | Vertical probe 2 electric field- raw adc value
-vertD | uint16_t[12] | 140 | 24 | Vertical delta electric field- raw adc value
-compassX | uint16_t[12] | 164 | 24 | Magnetic field x component- raw compass value, 1 per 5 seconds
-compassY | uint16_t[12] | 188 | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
-compassZ | uint16_t[12] | 212 | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
-cVert1 | uint16_t[15] | 236 | 30 | Vertical probe 1 conductivity data- raw adc value, see [note](#conductivity)
-cVert2 | uint16_t[15] | 266 | 30 | Vertical probe 2 conductivity data- raw adc value, see [note](#conductivity)
+horiz1 | int16_t[12] | 20 | 24 | Horizontal probe 1 electric field- raw adc value, 1 per 5 seconds
+horiz2 | int16_t[12] | 44 | 24 | Horizontal probe 2 electric field- raw adc value, 1 per 5 seconds
+horizD | int16_t[12] | 68 | 24 | Horizontal delta electric field- raw adc value, 1 per 5 seconds
+vert1 | int16_t[12] | 92 | 24 | Vertical probe 1 electric field- raw adc value
+vert2 | int16_t[12] | 116 | 24 | Vertical probe 2 electric field- raw adc value
+vertD | int16_t[12] | 140 | 24 | Vertical delta electric field- raw adc value
+compassX | int16_t[12] | 164 | 24 | Magnetic field x component- raw compass value, 1 per 5 seconds
+compassY | int16_t[12] | 188 | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
+compassZ | int16_t[12] | 212 | 24 | Magnetic field y component- raw compass value, 1 per 5 seconds
+cVert1 | int16_t[15] | 236 | 30 | Vertical probe 1 conductivity data- raw adc value, see [note](#conductivity)
+cVert2 | int16_t[15] | 266 | 30 | Vertical probe 2 conductivity data- raw adc value, see [note](#conductivity)
 ballast | uint8_t | 296 | 1 | Ballast status flags- see [table below](#ballast-status)
 cutdown | uint8_t | 297 | 1 | Cutdown status flags- see [table below](#cutdown-status)
 Ctime   | uint32_t | 298 | 4 | GPS time when last conductivity measurement was taken
@@ -36,7 +36,7 @@ Vbat- | uint16_t | 315 | 2 | Negative battery voltage, see [Supervision Decoding
 3.3V_I | uint16_t | 321 | 2 | Current drawn on 3.3V rail, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
 Tbat | uint16_t | 323 | 2 | Temperature of batteries, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
 Tcomp | uint16_t | 325 | 2 | Temperature of computing board, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
-Tmag | uint16_t | 327 | 2 | Temperature read by magnetometer, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
+Tmag | int16_t | 327 | 2 | Temperature read by magnetometer, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
 Tadc1 | int16_t | 329 | 2 | Temperature read by ADC1, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
 Tadc2 | int16_t | 331 | 2 | Temperature read by ADC2, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)
 Text | uint16_t | 333 | 2 | Temperature outside of the payload, see [Supervision Decoding](https://github.com/keleuk/GlobalCircuit/wiki/Supervision-Value-Decoding)

@@ -7,8 +7,8 @@ version | uint8_t | 0 | 1 | PayloadID/Protocol version. Most significant 4 bits 
 yikes | uint8_t | 1 | 1 | Error code bits- see [table below](#yikes-bits)
 seq | uint16_t | 2 | 2 | Sequence ID- 0 on boot, increments each packet
 time | uint32_t | 4 | 4 | GPS time, Unix epoch time (seconds since 01/01/1970, 00:00:00UTC)
-lat | uint32_t | 8 | 4 | GPS latitude, see [note](#gps-location)
-lon | uint32_t | 12 | 4 | GPS longitude, see [note](#gps-location)
+lat | int32_t | 8 | 4 | GPS latitude, see [note](#gps-location)
+lon | int32_t | 12 | 4 | GPS longitude, see [note](#gps-location)
 alt | uint32_t | 16 | 4 | GPS altitude, in meters*10
 horiz1 | int16_t[12] | 20 | 24 | Horizontal probe 1 electric field- raw adc value, 1 per 5 seconds
 horiz2 | int16_t[12] | 44 | 24 | Horizontal probe 2 electric field- raw adc value, 1 per 5 seconds

@@ -63,9 +63,9 @@ Value * 0.03125 = °C
 ### Trock
 Temperature of the RockBLOCK (unsigned 16 bits)
 
-((Value * 3.3 / 1023) - 2.4) * 100 = °C
+((Value * 3.3 / 1023) - 2.7) * 100 = °C
 
 ### Text
 Temperature external to the payload. (unsigned 16 bits)
 
-((Value * 3.3 / 1023) - 2.4) * 100 = °C
+((Value * 3.3 / 1023) - 2.7) * 100 = °C
